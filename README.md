@@ -1,4 +1,7 @@
-# DiuBangFileS (NASServer)
+# 本项目的新版已将服务端和客户端合二为一，并且在保留原有全部功能的基础上增加了外置存储支持，远程访问兼容等功能，改名为海狸猫文件，此旧版后续不在开发。
+# 新项目开源地址在这里https://github.com/DianDanHuaJuan/HaiLiMaoFiles。 
+
+
 
 本项目的新版已将服务端和客户端合二为一，并且增加了新的外置存储支持，远程访问兼容等功能，改名为海狸猫文件，新项目开源地址在这里https://github.com/DianDanHuaJuan/HaiLiMaoFiles
 面向 **Android** 的 NAS 服务端（Flutter）：围绕用户选定的共享目录提供 HTTPS 控制面 API、WebDAV、Relay、设备配对，以及共享目录内图片/视频的预览与缩略图能力。
